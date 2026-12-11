@@ -282,3 +282,9 @@ The poster will also be at the COMP division session at ACS on August 15th from 
   text: "HTuO Biosciences will be presenting at [Life Science BC’s Invest in BC](https://lifesciencesbc.ca/event/11th-annual-invest-in-bc-presented-by-lumira-ventures/#invest-in-bc), presented by [Lumira Ventures](https://www.lumiraventures.com/), on November 3-4, 2026. During the event, our CEO, Dr. Anthony Fejes, will be sharing our progress and exciting future opportunities."
   img: "../img/news/InvestBC2026.png"
   tags: [ "news","event" ]
+  ##############
+- date: "December 11, 2026"
+  text: "HTuO announces that it has established a research collaboration with a Top 5 global pharmaceutical company. The collaboration will focus on untilizing HTuO’s core technology, AtomForge, for an early stage drug discovery project."
+  img: "../img/news/Research_collab_2026.jpg"
+  tags: [ "news",]
+
