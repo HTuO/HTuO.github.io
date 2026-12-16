@@ -1,3 +1,9 @@
+// Footer copyright year, so it stays current between rebuilds.
+const copyrightYear = document.getElementById("copyright-year");
+if (copyrightYear) {
+  copyrightYear.textContent = new Date().getFullYear();
+}
+
 new Vue({
   el: "#app",
   delimiters : ['[[',']]'],
